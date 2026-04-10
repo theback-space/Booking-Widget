@@ -6,7 +6,27 @@
       "Bash(brew --version)",
       "Bash(brew list:*)",
       "Bash(/opt/homebrew/bin/brew --version)",
-      "Bash(/opt/homebrew/bin/brew list:*)"
+      "Bash(/opt/homebrew/bin/brew list:*)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Users/beaucasey/.nvm/versions/node/**)",
+      "Read(//Users/beaucasey/**)",
+      "Bash(export PATH=\"/Users/beaucasey/.nvm/versions/node/v20.20.2/bin:$PATH\")",
+      "Bash(npx next:*)",
+      "Bash(find '/Users/beaucasey/Booking Widget/src/app/api' -type f -name *.ts)",
+      "Bash(ls -la \"/Users/beaucasey/Booking Widget/src/app/\\(dashboard\\)/dashboard/\")",
+      "Bash(find \"/Users/beaucasey/Booking Widget/src/app/\\(dashboard\\)/dashboard\" -name \"page.tsx\" -o -name \"*.tsx\")",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/beaucasey/Booking Widget/$HOME/.nvm/**)",
+      "Bash(echo \"NVM_DIR=$NVM_DIR\")",
+      "Bash(command -v nvm)",
+      "Read(//Users/beaucasey/Booking Widget/$HOME/.nvm/alias/**)",
+      "Read(//Users/beaucasey/Booking Widget/$HOME/.nvm/versions/**)",
+      "Read(//Users/beaucasey/Booking Widget/$HOME/.nvm/versions/node/v20*/bin/**)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx drizzle-kit:*)",
+      "Bash(npx tsx:*)",
+      "Bash(open -a \"GitHub Desktop\" \"/Users/beaucasey/Booking Widget\")",
+      "Bash(open -a \"GitHub Desktop\")"
     ]
   }
 }
